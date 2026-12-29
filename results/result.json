@@ -1,0 +1,17 @@
+{
+ "name": "wmb_predrnn_pp",
+ "group": "WM_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the reference",
+ "metric": "5-step pixel MSE (32 x 32 grey, [0, 1])",
+ "value": 0.0044,
+ "chance": 0.0194,
+ "first10_loss": 0.02813,
+ "last10_loss": 0.00357,
+ "gpu_h": 0.029,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 13:04",
+ "notes": "PredRNN++ (Wang et al. 2018) reduced: 3 stacked convolutional LSTM cells with a zigzag spatial memory and a gradient highway unit after the first layer; MSE; 1200 train / 128 test videos of 3 bouncing balls; 5000 max steps; seed 777"
+}
